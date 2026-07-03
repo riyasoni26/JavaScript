@@ -20,3 +20,6 @@
 
 const upperCaseUserValue=users.map(u=>u.name.toLocaleUpperCase())
 console.log(upperCaseUserValue)
+
+const filteredValue=users.filter(user=>user.name==="Riya")
+console.log(filteredValue)

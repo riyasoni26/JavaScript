@@ -8,6 +8,7 @@
 
 async function getData() {
     try {
+        console.log("Before fetch");
         const response=await fetch('https://jsonplaceholder.typicode.com/posts/1');
         //Waits for fetch -> gets Pesponse object
 
@@ -24,3 +25,5 @@ async function getData() {
     }
 }
 getData();
+
+console.log("After fetch");
